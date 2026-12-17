@@ -14,11 +14,27 @@ A data analyst portfolio project exploring PhonePe transactions, user adoption, 
 
 Python · Pandas · Matplotlib · Jupyter Notebook · Excel data ingestion · Exploratory Data Analysis · Data quality checks · Aggregation · Data merging · Visualization · Business insights
 
-## Project files
+## Project structure
 
-- [Jupyter Notebook](phonepe%281%29.ipynb) — analysis code and saved outputs.
-- [Project Report](PROJECT_REPORT.md) — methodology, findings, business recommendations and limitations.
-- Original presentation: `PhonePe_Analytics_final.pptx` (provided separately; not yet uploaded).
+```text
+Phone_pay_data_analysis_/
+├── data/
+│   └── README.md
+├── notebooks/
+│   └── phonepe_analysis.ipynb
+├── presentation/
+│   └── README.md
+├── reports/
+│   └── PROJECT_REPORT.md
+├── requirements.txt
+└── README.md
+```
+
+- [Jupyter Notebook](notebooks/phonepe_analysis.ipynb) — analysis code and saved outputs.
+- [Project Report](reports/PROJECT_REPORT.md) — methodology, findings, recommendations and limitations.
+- [Dataset documentation](data/README.md) — workbook requirements and sheet descriptions.
+- [Presentation folder](presentation/README.md) — slide overview; original PPTX pending upload.
+- [Python dependencies](requirements.txt).
 
 ## Analytical workflow
 
@@ -34,14 +50,14 @@ Python · Pandas · Matplotlib · Jupyter Notebook · Excel data ingestion · Ex
 Install Python and the required libraries:
 
 ```bash
-pip install pandas matplotlib openpyxl jupyter
+pip install -r requirements.txt
 ```
 
-Place the original `phonepe-pulse_raw-data.xlsx` workbook next to the notebook and open the notebook in Jupyter. The workbook is required for a fresh execution and is not included in this repository at present. The notebook has saved outputs for review.
+Place your authorized copy of the original `phonepe-pulse_raw-data.xlsx` workbook in `data/`. Copy it into `notebooks/` for execution with the unchanged notebook, or update the five `read_excel` paths to `../data/phonepe-pulse_raw-data.xlsx` when running from the notebook directory. The workbook is required for a fresh execution and is not included in this repository at present. The notebook has saved outputs for review.
 
 ## Interpretation notes
 
-The findings are historical, based on the supplied project outputs. App opens are not completed payments; registration ratios are not verified individual adoption rates. The notebook's state/district consistency check needs correction before it can validate cross-level totals. See the [report](PROJECT_REPORT.md) for details.
+The findings are historical, based on the supplied project outputs. App opens are not completed payments; registration ratios are not verified individual adoption rates. The notebook's state/district consistency check needs correction before it can validate cross-level totals. See the [report](reports/PROJECT_REPORT.md) for details.
 
 ## Author
 
