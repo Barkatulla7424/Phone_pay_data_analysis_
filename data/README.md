@@ -1,6 +1,12 @@
-# Dataset
+# 📂 Dataset documentation
+
+[← Project home](../README.md) · [Analysis notebook](../notebooks/phonepe_analysis.ipynb)
+
+## Data availability
 
 The original Excel workbook is not included in this repository. Place the authorized copy of `phonepe-pulse_raw-data.xlsx` here.
+
+## Dataset inventory
 
 | Excel sheet | Rows |
 |---|---:|
