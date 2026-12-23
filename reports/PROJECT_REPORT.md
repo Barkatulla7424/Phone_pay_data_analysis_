@@ -1,8 +1,14 @@
-# PhonePe Transaction and User Analytics — Project Report
+# 📊 PhonePe Transaction and User Analytics
+
+**Technical project report | Q1 2018 – Q2 2021**
+
+[← Project home](../README.md) · [Notebook](../notebooks/phonepe_analysis.ipynb) · [Dataset](../data/README.md)
+
+---
 
 ## Executive summary
 
-This portfolio project explores digital payment activity, registered users, app opens, device usage and demographic relationships across India from Q1 2018 through Q2 2021. The analysis uses Python, Pandas and Matplotlib in Jupyter Notebook. The findings below are historical and reflect the supplied notebook and presentation, not current PhonePe performance.
+This portfolio project explores digital payment activity, registered users, app opens, device usage and demographic relationships across India from Q1 2018 through Q2 2021. The analysis uses Python, Pandas, NumPy and Matplotlib in Jupyter Notebook. The findings below are historical and reflect the supplied notebook and presentation, not current PhonePe performance.
 
 ## Data and methodology
 
